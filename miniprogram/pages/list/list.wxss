@@ -1,0 +1,41 @@
+/* 搜索框 */
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: var(--card);
+  border-radius: 999rpx;
+  padding: 16rpx 28rpx;
+  box-shadow: 0 8rpx 30rpx rgba(31, 35, 41, 0.05);
+}
+
+.search-icon {
+  font-size: 32rpx;
+  margin-right: 14rpx;
+}
+
+.search-input {
+  flex: 1;
+  font-size: 28rpx;
+}
+
+/* 分类标签 */
+.tags {
+  white-space: nowrap;
+  margin: 28rpx 0 8rpx;
+}
+
+.tag-item {
+  display: inline-block;
+  padding: 12rpx 32rpx;
+  margin-right: 18rpx;
+  background: var(--card);
+  border-radius: 999rpx;
+  font-size: 26rpx;
+  color: var(--text-sub);
+}
+
+.tag-item.active {
+  background: var(--theme);
+  color: #fff;
+  font-weight: 600;
+}

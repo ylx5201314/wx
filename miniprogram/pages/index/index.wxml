@@ -1,0 +1,48 @@
+<view class="page">
+
+  <!-- 顶部轮播图 -->
+  <swiper
+    class="banner"
+    indicator-dots
+    autoplay
+    circular
+    interval="3500"
+    indicator-active-color="#ffffff"
+    indicator-color="rgba(255,255,255,0.4)"
+  >
+    <swiper-item wx:for="{{banners}}" wx:key="id">
+      <view class="banner-slide" style="background: {{item.color}}">
+        <view class="banner-title">{{item.title}}</view>
+        <view class="banner-desc">{{item.desc}}</view>
+      </view>
+    </swiper-item>
+  </swiper>
+
+  <!-- 功能入口九宫格 -->
+  <view class="card entry-grid">
+    <view
+      class="entry"
+      wx:for="{{entries}}"
+      wx:key="id"
+      data-name="{{item.name}}"
+      bindtap="onTapEntry"
+    >
+      <view class="entry-icon">{{item.icon}}</view>
+      <view class="entry-name">{{item.name}}</view>
+    </view>
+  </view>
+
+  <!-- 内容列表 -->
+  <view class="section-title">
+    <text>为你推荐</text>
+    <text class="more" bindtap="goList">查看更多 ›</text>
+  </view>
+
+  <card
+    wx:for="{{items}}"
+    wx:key="id"
+    item="{{item}}"
+    bind:tap="onTapCard"
+  />
+
+</view>

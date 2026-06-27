@@ -1,0 +1,93 @@
+/* app.wxss —— 全局样式文件，这里写的样式对所有页面都生效 */
+
+/* ====== 主题变量：想换颜色，改这里就行 ====== */
+page {
+  --theme: #3b6cff;          /* 主题色（按钮、选中状态等） */
+  --theme-light: #eaf0ff;    /* 主题浅色（背景、标签等） */
+  --bg: #f5f6fa;             /* 页面背景色 */
+  --card: #ffffff;           /* 卡片背景色 */
+  --text: #1f2329;           /* 主要文字颜色 */
+  --text-sub: #8a909c;       /* 次要文字颜色 */
+  --border: #eef0f4;         /* 分隔线颜色 */
+  --radius: 24rpx;           /* 圆角大小 */
+
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+  font-size: 28rpx;
+  line-height: 1.6;
+}
+
+/* ====== 一些可以在任意页面直接套用的通用样式 ====== */
+
+/* 整页容器，留出左右安全边距 */
+.page {
+  min-height: 100vh;
+  padding: 24rpx;
+  box-sizing: border-box;
+}
+
+/* 卡片：白底、圆角、淡阴影 */
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: 0 8rpx 30rpx rgba(31, 35, 41, 0.05);
+  overflow: hidden;
+}
+
+/* 区块标题 */
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 36rpx 8rpx 20rpx;
+  font-size: 32rpx;
+  font-weight: 600;
+}
+
+.section-title .more {
+  font-size: 26rpx;
+  font-weight: 400;
+  color: var(--text-sub);
+}
+
+/* 主按钮 */
+.btn-primary {
+  background: var(--theme);
+  color: #fff;
+  border-radius: 999rpx;
+  text-align: center;
+  font-size: 30rpx;
+  padding: 24rpx 0;
+  border: none;
+}
+
+.btn-primary::after {
+  border: none;
+}
+
+/* 标签（小圆角彩色块） */
+.tag {
+  display: inline-block;
+  padding: 4rpx 16rpx;
+  border-radius: 999rpx;
+  background: var(--theme-light);
+  color: var(--theme);
+  font-size: 22rpx;
+  line-height: 1.8;
+}
+
+/* 文字截断：超出一行显示省略号 */
+.ellipsis {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* 文字截断：超出两行显示省略号 */
+.ellipsis-2 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}

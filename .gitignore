@@ -1,0 +1,9 @@
+# 微信开发者工具生成的临时/缓存文件
+node_modules/
+miniprogram_npm/
+.DS_Store
+*.log
+
+# 编辑器配置
+.idea/
+.vscode/
