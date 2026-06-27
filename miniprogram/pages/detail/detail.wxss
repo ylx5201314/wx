@@ -1,0 +1,89 @@
+.detail {
+  padding-bottom: 160rpx; /* 给底部操作栏留出空间 */
+}
+
+.detail-cover {
+  height: 360rpx;
+  border-radius: var(--radius);
+  background: var(--theme-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 180rpx;
+}
+
+.detail-head {
+  margin-top: 24rpx;
+  padding: 30rpx;
+}
+
+.detail-title {
+  font-size: 38rpx;
+  font-weight: 700;
+}
+
+.detail-meta {
+  display: flex;
+  align-items: center;
+  margin-top: 16rpx;
+}
+
+.detail-info {
+  margin-left: 16rpx;
+  font-size: 24rpx;
+  color: var(--text-sub);
+}
+
+.detail-price {
+  margin-top: 16rpx;
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #ff5b4c;
+}
+
+.detail-body {
+  margin-top: 24rpx;
+  padding: 0 30rpx 30rpx;
+}
+
+.detail-content {
+  display: block;
+  font-size: 28rpx;
+  color: #3a3f48;
+  white-space: pre-wrap; /* 保留数据里的换行 */
+}
+
+/* 底部固定操作栏 */
+.detail-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  padding: 16rpx 24rpx;
+  padding-bottom: calc(16rpx + env(safe-area-inset-bottom));
+  background: #fff;
+  box-shadow: 0 -6rpx 20rpx rgba(31, 35, 41, 0.06);
+}
+
+.bar-action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 120rpx;
+  color: var(--text-sub);
+}
+
+.bar-icon {
+  font-size: 40rpx;
+}
+
+.bar-text {
+  font-size: 22rpx;
+}
+
+.bar-btn {
+  flex: 1;
+  margin-left: 20rpx;
+}

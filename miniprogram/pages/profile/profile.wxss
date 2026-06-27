@@ -1,0 +1,155 @@
+.profile {
+  min-height: 100vh;
+  padding: 24rpx;
+  box-sizing: border-box;
+}
+
+/* 顶部用户区 */
+.header {
+  background: linear-gradient(135deg, #3b6cff, #7aa0ff);
+  border-radius: var(--radius);
+  padding: 50rpx 40rpx;
+  color: #fff;
+  display: flex;
+  align-items: center;
+}
+
+.avatar {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 56rpx;
+}
+
+.avatar-default {
+  color: #fff;
+}
+
+.hello {
+  margin-left: 28rpx;
+}
+
+.nick {
+  font-size: 38rpx;
+  font-weight: 700;
+}
+
+.sub {
+  margin-top: 8rpx;
+  font-size: 26rpx;
+  opacity: 0.9;
+}
+
+/* 未登录登录框 */
+.login-box {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.avatar-btn {
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  line-height: normal;
+}
+
+.avatar-btn::after {
+  border: none;
+}
+
+.nick-input {
+  flex: 1;
+  margin-left: 24rpx;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 16rpx;
+  padding: 16rpx 24rpx;
+  color: #fff;
+  font-size: 26rpx;
+  min-width: 240rpx;
+}
+
+.login-btn {
+  margin-top: 24rpx;
+  width: 100%;
+  background: #fff;
+  color: var(--theme);
+}
+
+/* 数据统计 */
+.stats {
+  display: flex;
+  margin-top: 24rpx;
+  padding: 36rpx 0;
+}
+
+.stat {
+  flex: 1;
+  text-align: center;
+}
+
+.stat .num {
+  font-size: 40rpx;
+  font-weight: 700;
+}
+
+.stat .label {
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: var(--text-sub);
+}
+
+/* 菜单 */
+.menu {
+  margin-top: 24rpx;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 32rpx 30rpx;
+  border-bottom: 1rpx solid var(--border);
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.menu-left {
+  display: flex;
+  align-items: center;
+}
+
+.menu-icon {
+  margin-right: 20rpx;
+  font-size: 36rpx;
+}
+
+.menu-arrow {
+  color: var(--text-sub);
+  font-size: 40rpx;
+}
+
+/* 退出登录 */
+.logout {
+  margin-top: 24rpx;
+  text-align: center;
+  color: #ff5b4c;
+  font-size: 28rpx;
+  padding: 28rpx;
+  background: var(--card);
+  border-radius: var(--radius);
+}
+
+.footer {
+  text-align: center;
+  color: var(--text-sub);
+  font-size: 22rpx;
+  margin: 50rpx 0 30rpx;
+}

@@ -1,0 +1,53 @@
+<view class="profile">
+
+  <!-- 顶部用户区域 -->
+  <view class="header">
+    <block wx:if="{{userInfo}}">
+      <image class="avatar" wx:if="{{userInfo.avatarUrl}}" src="{{userInfo.avatarUrl}}" mode="aspectFill" />
+      <view class="avatar avatar-default" wx:else>👤</view>
+      <view class="hello">
+        <view class="nick">{{userInfo.nickName || '微信用户'}}</view>
+        <view class="sub">欢迎回来 👋</view>
+      </view>
+    </block>
+
+    <!-- 未登录时显示登录入口 -->
+    <view class="login-box" wx:else>
+      <button class="avatar-btn" open-type="chooseAvatar" bind:chooseavatar="onChooseAvatar">
+        <view class="avatar avatar-default">＋</view>
+      </button>
+      <input class="nick-input" type="nickname" placeholder="点击左侧选头像，这里填昵称" bindinput="onNickInput" />
+      <button class="btn-primary login-btn" bindtap="login">保存信息</button>
+    </view>
+  </view>
+
+  <!-- 数据统计 -->
+  <view class="card stats">
+    <view class="stat"><view class="num">0</view><view class="label">订单</view></view>
+    <view class="stat"><view class="num">0</view><view class="label">收藏</view></view>
+    <view class="stat"><view class="num">0</view><view class="label">优惠券</view></view>
+  </view>
+
+  <!-- 菜单列表 -->
+  <view class="card menu">
+    <view
+      class="menu-item"
+      wx:for="{{menus}}"
+      wx:key="id"
+      data-id="{{item.id}}"
+      bindtap="onTapMenu"
+    >
+      <view class="menu-left">
+        <text class="menu-icon">{{item.icon}}</text>
+        <text>{{item.name}}</text>
+      </view>
+      <text class="menu-arrow">›</text>
+    </view>
+  </view>
+
+  <!-- 退出登录 -->
+  <view class="logout" wx:if="{{userInfo}}" bindtap="logout">退出登录</view>
+
+  <view class="footer">由你和 AI 助手共同维护 · v1.0.0</view>
+
+</view>

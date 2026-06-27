@@ -1,0 +1,31 @@
+<view class="page detail" wx:if="{{item}}">
+
+  <!-- 封面 -->
+  <view class="detail-cover">{{item.cover}}</view>
+
+  <!-- 标题与基本信息 -->
+  <view class="card detail-head">
+    <view class="detail-title">{{item.title}}</view>
+    <view class="detail-meta">
+      <text class="tag" wx:if="{{item.tag}}">{{item.tag}}</text>
+      <text class="detail-info">{{item.author}} · {{item.date}}</text>
+    </view>
+    <view class="detail-price">{{item.price}}</view>
+  </view>
+
+  <!-- 正文 -->
+  <view class="card detail-body">
+    <view class="section-title"><text>详细介绍</text></view>
+    <text class="detail-content">{{item.content}}</text>
+  </view>
+
+  <!-- 底部操作栏 -->
+  <view class="detail-bar">
+    <view class="bar-action" bindtap="toggleCollect">
+      <view class="bar-icon">{{collected ? '⭐' : '☆'}}</view>
+      <view class="bar-text">{{collected ? '已收藏' : '收藏'}}</view>
+    </view>
+    <button class="btn-primary bar-btn" bindtap="onPrimary">立即咨询</button>
+  </view>
+
+</view>

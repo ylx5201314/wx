@@ -1,0 +1,11 @@
+<view class="card item-card" bindtap="onTap">
+  <view class="cover">{{item.cover}}</view>
+  <view class="info">
+    <view class="title ellipsis">{{item.title}}</view>
+    <view class="summary ellipsis-2">{{item.summary}}</view>
+    <view class="meta">
+      <text class="tag" wx:if="{{item.tag}}">{{item.tag}}</text>
+      <text class="price">{{item.price}}</text>
+    </view>
+  </view>
+</view>
